@@ -156,3 +156,12 @@ double value = a.ToDouble();  // 0.5
 // Конвертация из double с точностью 2 знака
 var fromDouble = RationalNumber.FromDouble(0.75, 2);  // 3/4
 ```
+
+## Пример работы программы
+![img.png](img.png)
+![img_1.png](img_1.png)
+![img_2.png](img_2.png)
+![img_3.png](img_3.png)
+![img_4.png](img_4.png)
+![img_5.png](img_5.png)
+![img_6.png](img_6.png)
